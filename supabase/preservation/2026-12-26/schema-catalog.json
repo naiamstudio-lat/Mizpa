@@ -1,0 +1,1878 @@
+{
+  "buckets": [
+    {
+      "allowed_mime_types": null,
+      "file_size_limit": 5242880,
+      "id": "site-checkpoints",
+      "name": "site-checkpoints",
+      "public": false
+    }
+  ],
+  "columns": [
+    {
+      "attnum": 1,
+      "column_default": "gen_random_uuid()",
+      "column_name": "id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "agent_skills"
+    },
+    {
+      "attnum": 2,
+      "column_default": null,
+      "column_name": "project_id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "agent_skills"
+    },
+    {
+      "attnum": 3,
+      "column_default": null,
+      "column_name": "name",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "agent_skills"
+    },
+    {
+      "attnum": 4,
+      "column_default": null,
+      "column_name": "description",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "agent_skills"
+    },
+    {
+      "attnum": 5,
+      "column_default": "''::text",
+      "column_name": "content",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "agent_skills"
+    },
+    {
+      "attnum": 6,
+      "column_default": "now()",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "agent_skills"
+    },
+    {
+      "attnum": 7,
+      "column_default": "now()",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "agent_skills"
+    },
+    {
+      "attnum": 1,
+      "column_default": "gen_random_uuid()",
+      "column_name": "id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "chat_messages"
+    },
+    {
+      "attnum": 2,
+      "column_default": null,
+      "column_name": "session_id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "chat_messages"
+    },
+    {
+      "attnum": 3,
+      "column_default": null,
+      "column_name": "role",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "chat_messages"
+    },
+    {
+      "attnum": 4,
+      "column_default": "''::text",
+      "column_name": "content",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "chat_messages"
+    },
+    {
+      "attnum": 5,
+      "column_default": null,
+      "column_name": "tool_calls",
+      "data_type": "jsonb",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "chat_messages"
+    },
+    {
+      "attnum": 6,
+      "column_default": "now()",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "chat_messages"
+    },
+    {
+      "attnum": 1,
+      "column_default": "gen_random_uuid()",
+      "column_name": "id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "chat_sessions"
+    },
+    {
+      "attnum": 2,
+      "column_default": null,
+      "column_name": "project_id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "chat_sessions"
+    },
+    {
+      "attnum": 3,
+      "column_default": null,
+      "column_name": "title",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "chat_sessions"
+    },
+    {
+      "attnum": 4,
+      "column_default": "now()",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "chat_sessions"
+    },
+    {
+      "attnum": 5,
+      "column_default": "now()",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "chat_sessions"
+    },
+    {
+      "attnum": 1,
+      "column_default": "gen_random_uuid()",
+      "column_name": "id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "github_syncs"
+    },
+    {
+      "attnum": 2,
+      "column_default": null,
+      "column_name": "project_id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "github_syncs"
+    },
+    {
+      "attnum": 3,
+      "column_default": null,
+      "column_name": "commit_sha",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "github_syncs"
+    },
+    {
+      "attnum": 4,
+      "column_default": "'pending'::text",
+      "column_name": "status",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "github_syncs"
+    },
+    {
+      "attnum": 5,
+      "column_default": null,
+      "column_name": "logs",
+      "data_type": "jsonb",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "github_syncs"
+    },
+    {
+      "attnum": 6,
+      "column_default": null,
+      "column_name": "last_synced_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "github_syncs"
+    },
+    {
+      "attnum": 7,
+      "column_default": "now()",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "github_syncs"
+    },
+    {
+      "attnum": 8,
+      "column_default": "now()",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "github_syncs"
+    },
+    {
+      "attnum": 1,
+      "column_default": null,
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "organization_members"
+    },
+    {
+      "attnum": 2,
+      "column_default": null,
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "organization_members"
+    },
+    {
+      "attnum": 3,
+      "column_default": "'member'::text",
+      "column_name": "role",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "organization_members"
+    },
+    {
+      "attnum": 4,
+      "column_default": "now()",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "organization_members"
+    },
+    {
+      "attnum": 1,
+      "column_default": "gen_random_uuid()",
+      "column_name": "id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "organizations"
+    },
+    {
+      "attnum": 2,
+      "column_default": null,
+      "column_name": "owner_id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "organizations"
+    },
+    {
+      "attnum": 3,
+      "column_default": null,
+      "column_name": "name",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "organizations"
+    },
+    {
+      "attnum": 4,
+      "column_default": null,
+      "column_name": "slug",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "organizations"
+    },
+    {
+      "attnum": 5,
+      "column_default": "'free'::text",
+      "column_name": "tier",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "organizations"
+    },
+    {
+      "attnum": 6,
+      "column_default": "now()",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "organizations"
+    },
+    {
+      "attnum": 7,
+      "column_default": "now()",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "organizations"
+    },
+    {
+      "attnum": 1,
+      "column_default": null,
+      "column_name": "id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "profiles"
+    },
+    {
+      "attnum": 2,
+      "column_default": null,
+      "column_name": "email",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "profiles"
+    },
+    {
+      "attnum": 3,
+      "column_default": null,
+      "column_name": "display_name",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "profiles"
+    },
+    {
+      "attnum": 4,
+      "column_default": "now()",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "profiles"
+    },
+    {
+      "attnum": 5,
+      "column_default": "now()",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "profiles"
+    },
+    {
+      "attnum": 1,
+      "column_default": "gen_random_uuid()",
+      "column_name": "id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "project_audits"
+    },
+    {
+      "attnum": 2,
+      "column_default": null,
+      "column_name": "project_id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "project_audits"
+    },
+    {
+      "attnum": 3,
+      "column_default": null,
+      "column_name": "source_url",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "project_audits"
+    },
+    {
+      "attnum": 4,
+      "column_default": null,
+      "column_name": "overall_score",
+      "data_type": "integer",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "project_audits"
+    },
+    {
+      "attnum": 5,
+      "column_default": null,
+      "column_name": "fidelity_score",
+      "data_type": "integer",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "project_audits"
+    },
+    {
+      "attnum": 6,
+      "column_default": null,
+      "column_name": "fidelity_breakdown",
+      "data_type": "jsonb",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "project_audits"
+    },
+    {
+      "attnum": 7,
+      "column_default": null,
+      "column_name": "metrics",
+      "data_type": "jsonb",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "project_audits"
+    },
+    {
+      "attnum": 8,
+      "column_default": null,
+      "column_name": "extracted_tokens",
+      "data_type": "jsonb",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "project_audits"
+    },
+    {
+      "attnum": 9,
+      "column_default": null,
+      "column_name": "readiness_level",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "project_audits"
+    },
+    {
+      "attnum": 10,
+      "column_default": null,
+      "column_name": "summary_text",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "project_audits"
+    },
+    {
+      "attnum": 11,
+      "column_default": null,
+      "column_name": "generated_llms_txt",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "project_audits"
+    },
+    {
+      "attnum": 12,
+      "column_default": null,
+      "column_name": "generated_llms_full_txt",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "project_audits"
+    },
+    {
+      "attnum": 13,
+      "column_default": null,
+      "column_name": "generated_agents_md",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "project_audits"
+    },
+    {
+      "attnum": 14,
+      "column_default": null,
+      "column_name": "generated_design_md",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "project_audits"
+    },
+    {
+      "attnum": 15,
+      "column_default": null,
+      "column_name": "design_tokens",
+      "data_type": "jsonb",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "project_audits"
+    },
+    {
+      "attnum": 16,
+      "column_default": "false",
+      "column_name": "requires_browser_rendering",
+      "data_type": "boolean",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "project_audits"
+    },
+    {
+      "attnum": 17,
+      "column_default": "now()",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "project_audits"
+    },
+    {
+      "attnum": 18,
+      "column_default": "now()",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "project_audits"
+    },
+    {
+      "attnum": 1,
+      "column_default": "gen_random_uuid()",
+      "column_name": "id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "project_files"
+    },
+    {
+      "attnum": 2,
+      "column_default": null,
+      "column_name": "project_id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "project_files"
+    },
+    {
+      "attnum": 3,
+      "column_default": null,
+      "column_name": "path",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "project_files"
+    },
+    {
+      "attnum": 4,
+      "column_default": "''::text",
+      "column_name": "content",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "project_files"
+    },
+    {
+      "attnum": 5,
+      "column_default": "now()",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "project_files"
+    },
+    {
+      "attnum": 6,
+      "column_default": "now()",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "project_files"
+    },
+    {
+      "attnum": 1,
+      "column_default": "gen_random_uuid()",
+      "column_name": "id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "projects"
+    },
+    {
+      "attnum": 2,
+      "column_default": null,
+      "column_name": "organization_id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "projects"
+    },
+    {
+      "attnum": 3,
+      "column_default": null,
+      "column_name": "name",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "projects"
+    },
+    {
+      "attnum": 4,
+      "column_default": "'vite'::text",
+      "column_name": "template",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "projects"
+    },
+    {
+      "attnum": 5,
+      "column_default": null,
+      "column_name": "target_url",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "projects"
+    },
+    {
+      "attnum": 6,
+      "column_default": "false",
+      "column_name": "is_cloned_replica",
+      "data_type": "boolean",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "projects"
+    },
+    {
+      "attnum": 7,
+      "column_default": null,
+      "column_name": "git_repo",
+      "data_type": "jsonb",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "projects"
+    },
+    {
+      "attnum": 8,
+      "column_default": null,
+      "column_name": "gist_id",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "projects"
+    },
+    {
+      "attnum": 9,
+      "column_default": null,
+      "column_name": "gist_url",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "projects"
+    },
+    {
+      "attnum": 10,
+      "column_default": null,
+      "column_name": "last_synced_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "projects"
+    },
+    {
+      "attnum": 11,
+      "column_default": "now()",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "projects"
+    },
+    {
+      "attnum": 12,
+      "column_default": "now()",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "projects"
+    },
+    {
+      "attnum": 1,
+      "column_default": "gen_random_uuid()",
+      "column_name": "id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "user_credentials"
+    },
+    {
+      "attnum": 2,
+      "column_default": null,
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "user_credentials"
+    },
+    {
+      "attnum": 3,
+      "column_default": null,
+      "column_name": "kind",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "user_credentials"
+    },
+    {
+      "attnum": 4,
+      "column_default": null,
+      "column_name": "provider",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "user_credentials"
+    },
+    {
+      "attnum": 5,
+      "column_default": null,
+      "column_name": "label",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": false,
+      "table_name": "user_credentials"
+    },
+    {
+      "attnum": 6,
+      "column_default": null,
+      "column_name": "secret",
+      "data_type": "text",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "user_credentials"
+    },
+    {
+      "attnum": 7,
+      "column_default": "now()",
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "user_credentials"
+    },
+    {
+      "attnum": 8,
+      "column_default": "now()",
+      "column_name": "updated_at",
+      "data_type": "timestamp with time zone",
+      "generated_kind": "",
+      "identity_kind": "",
+      "not_null": true,
+      "table_name": "user_credentials"
+    }
+  ],
+  "constraints": [
+    {
+      "constraint_name": "agent_skills_pkey",
+      "constraint_type": "p",
+      "definition": "PRIMARY KEY (id)",
+      "table_name": "agent_skills"
+    },
+    {
+      "constraint_name": "agent_skills_project_id_fkey",
+      "constraint_type": "f",
+      "definition": "FOREIGN KEY (project_id) REFERENCES projects(id) ON DELETE CASCADE",
+      "table_name": "agent_skills"
+    },
+    {
+      "constraint_name": "agent_skills_project_id_name_key",
+      "constraint_type": "u",
+      "definition": "UNIQUE (project_id, name)",
+      "table_name": "agent_skills"
+    },
+    {
+      "constraint_name": "chat_messages_pkey",
+      "constraint_type": "p",
+      "definition": "PRIMARY KEY (id)",
+      "table_name": "chat_messages"
+    },
+    {
+      "constraint_name": "chat_messages_role_check",
+      "constraint_type": "c",
+      "definition": "CHECK ((role = ANY (ARRAY['user'::text, 'assistant'::text, 'system'::text, 'tool'::text])))",
+      "table_name": "chat_messages"
+    },
+    {
+      "constraint_name": "chat_messages_session_id_fkey",
+      "constraint_type": "f",
+      "definition": "FOREIGN KEY (session_id) REFERENCES chat_sessions(id) ON DELETE CASCADE",
+      "table_name": "chat_messages"
+    },
+    {
+      "constraint_name": "chat_sessions_pkey",
+      "constraint_type": "p",
+      "definition": "PRIMARY KEY (id)",
+      "table_name": "chat_sessions"
+    },
+    {
+      "constraint_name": "chat_sessions_project_id_fkey",
+      "constraint_type": "f",
+      "definition": "FOREIGN KEY (project_id) REFERENCES projects(id) ON DELETE CASCADE",
+      "table_name": "chat_sessions"
+    },
+    {
+      "constraint_name": "github_syncs_pkey",
+      "constraint_type": "p",
+      "definition": "PRIMARY KEY (id)",
+      "table_name": "github_syncs"
+    },
+    {
+      "constraint_name": "github_syncs_project_id_fkey",
+      "constraint_type": "f",
+      "definition": "FOREIGN KEY (project_id) REFERENCES projects(id) ON DELETE CASCADE",
+      "table_name": "github_syncs"
+    },
+    {
+      "constraint_name": "github_syncs_status_check",
+      "constraint_type": "c",
+      "definition": "CHECK ((status = ANY (ARRAY['pending'::text, 'syncing'::text, 'success'::text, 'error'::text])))",
+      "table_name": "github_syncs"
+    },
+    {
+      "constraint_name": "organization_members_organization_id_fkey",
+      "constraint_type": "f",
+      "definition": "FOREIGN KEY (organization_id) REFERENCES organizations(id) ON DELETE CASCADE",
+      "table_name": "organization_members"
+    },
+    {
+      "constraint_name": "organization_members_pkey",
+      "constraint_type": "p",
+      "definition": "PRIMARY KEY (organization_id, user_id)",
+      "table_name": "organization_members"
+    },
+    {
+      "constraint_name": "organization_members_role_check",
+      "constraint_type": "c",
+      "definition": "CHECK ((role = ANY (ARRAY['owner'::text, 'admin'::text, 'member'::text])))",
+      "table_name": "organization_members"
+    },
+    {
+      "constraint_name": "organization_members_user_id_fkey",
+      "constraint_type": "f",
+      "definition": "FOREIGN KEY (user_id) REFERENCES auth.users(id) ON DELETE CASCADE",
+      "table_name": "organization_members"
+    },
+    {
+      "constraint_name": "organizations_owner_id_fkey",
+      "constraint_type": "f",
+      "definition": "FOREIGN KEY (owner_id) REFERENCES auth.users(id) ON DELETE CASCADE",
+      "table_name": "organizations"
+    },
+    {
+      "constraint_name": "organizations_pkey",
+      "constraint_type": "p",
+      "definition": "PRIMARY KEY (id)",
+      "table_name": "organizations"
+    },
+    {
+      "constraint_name": "organizations_tier_check",
+      "constraint_type": "c",
+      "definition": "CHECK ((tier = ANY (ARRAY['free'::text, 'pro'::text, 'team'::text, 'enterprise'::text])))",
+      "table_name": "organizations"
+    },
+    {
+      "constraint_name": "profiles_id_fkey",
+      "constraint_type": "f",
+      "definition": "FOREIGN KEY (id) REFERENCES auth.users(id) ON DELETE CASCADE",
+      "table_name": "profiles"
+    },
+    {
+      "constraint_name": "profiles_pkey",
+      "constraint_type": "p",
+      "definition": "PRIMARY KEY (id)",
+      "table_name": "profiles"
+    },
+    {
+      "constraint_name": "project_audits_pkey",
+      "constraint_type": "p",
+      "definition": "PRIMARY KEY (id)",
+      "table_name": "project_audits"
+    },
+    {
+      "constraint_name": "project_audits_project_id_fkey",
+      "constraint_type": "f",
+      "definition": "FOREIGN KEY (project_id) REFERENCES projects(id) ON DELETE CASCADE",
+      "table_name": "project_audits"
+    },
+    {
+      "constraint_name": "project_files_pkey",
+      "constraint_type": "p",
+      "definition": "PRIMARY KEY (id)",
+      "table_name": "project_files"
+    },
+    {
+      "constraint_name": "project_files_project_id_fkey",
+      "constraint_type": "f",
+      "definition": "FOREIGN KEY (project_id) REFERENCES projects(id) ON DELETE CASCADE",
+      "table_name": "project_files"
+    },
+    {
+      "constraint_name": "project_files_project_id_path_key",
+      "constraint_type": "u",
+      "definition": "UNIQUE (project_id, path)",
+      "table_name": "project_files"
+    },
+    {
+      "constraint_name": "projects_organization_id_fkey",
+      "constraint_type": "f",
+      "definition": "FOREIGN KEY (organization_id) REFERENCES organizations(id) ON DELETE CASCADE",
+      "table_name": "projects"
+    },
+    {
+      "constraint_name": "projects_pkey",
+      "constraint_type": "p",
+      "definition": "PRIMARY KEY (id)",
+      "table_name": "projects"
+    },
+    {
+      "constraint_name": "projects_template_check",
+      "constraint_type": "c",
+      "definition": "CHECK ((template = ANY (ARRAY['vite'::text, 'next'::text, 'astro'::text, 'node'::text])))",
+      "table_name": "projects"
+    },
+    {
+      "constraint_name": "user_credentials_kind_check",
+      "constraint_type": "c",
+      "definition": "CHECK ((kind = ANY (ARRAY['byok'::text, 'github'::text])))",
+      "table_name": "user_credentials"
+    },
+    {
+      "constraint_name": "user_credentials_pkey",
+      "constraint_type": "p",
+      "definition": "PRIMARY KEY (id)",
+      "table_name": "user_credentials"
+    },
+    {
+      "constraint_name": "user_credentials_user_id_fkey",
+      "constraint_type": "f",
+      "definition": "FOREIGN KEY (user_id) REFERENCES auth.users(id) ON DELETE CASCADE",
+      "table_name": "user_credentials"
+    },
+    {
+      "constraint_name": "user_credentials_user_id_kind_provider_key",
+      "constraint_type": "u",
+      "definition": "UNIQUE (user_id, kind, provider)",
+      "table_name": "user_credentials"
+    }
+  ],
+  "extensions": [
+    {
+      "extension_name": "pg_stat_statements",
+      "version": "1.11"
+    },
+    {
+      "extension_name": "pgcrypto",
+      "version": "1.3"
+    },
+    {
+      "extension_name": "pgmq",
+      "version": "1.5.1"
+    },
+    {
+      "extension_name": "plpgsql",
+      "version": "1.0"
+    },
+    {
+      "extension_name": "supabase_vault",
+      "version": "0.3.1"
+    },
+    {
+      "extension_name": "uuid-ossp",
+      "version": "1.1"
+    }
+  ],
+  "function_names": [
+    {
+      "function_name": "can_access_chat_session",
+      "identity_args": "session_uuid uuid",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "function_name": "can_access_project",
+      "identity_args": "project_uuid uuid",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "function_name": "delete_credential",
+      "identity_args": "p_kind text, p_provider text",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "function_name": "delete_credential_for",
+      "identity_args": "p_user_id uuid, p_kind text, p_provider text",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "function_name": "fx_consume_quota",
+      "identity_args": "p_user_id uuid, p_cost bigint, p_window interval, p_default_limit bigint",
+      "language": "plpgsql",
+      "security_definer": true
+    },
+    {
+      "function_name": "fx_settle_quota",
+      "identity_args": "p_user_id uuid, p_reserved bigint, p_actual bigint, p_window interval",
+      "language": "plpgsql",
+      "security_definer": true
+    },
+    {
+      "function_name": "handle_updated_at",
+      "identity_args": "",
+      "language": "plpgsql",
+      "security_definer": false
+    },
+    {
+      "function_name": "is_org_member",
+      "identity_args": "org_id uuid",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "function_name": "is_org_owner",
+      "identity_args": "org_id uuid",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "function_name": "list_credential_providers",
+      "identity_args": "",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "function_name": "list_credential_providers_for",
+      "identity_args": "p_user_id uuid",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "function_name": "pgmq_delete",
+      "identity_args": "queue_name text, msg_id bigint",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "function_name": "pgmq_metrics",
+      "identity_args": "queue_name text",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "function_name": "pgmq_read",
+      "identity_args": "queue_name text, vt integer, qty integer",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "function_name": "pgmq_send",
+      "identity_args": "queue_name text, msg jsonb",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "function_name": "pgmq_set_vt",
+      "identity_args": "queue_name text, msg_id bigint, vt integer",
+      "language": "plpgsql",
+      "security_definer": true
+    }
+  ],
+  "functions": [
+    {
+      "definition": "CREATE OR REPLACE FUNCTION public.can_access_chat_session(session_uuid uuid)\n RETURNS boolean\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\n  select exists (\n    select 1 from public.chat_sessions s\n    where s.id = session_uuid and public.can_access_project(s.project_id)\n  );\n$function$\n",
+      "function_name": "can_access_chat_session",
+      "identity_args": "session_uuid uuid",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "definition": "CREATE OR REPLACE FUNCTION public.can_access_project(project_uuid uuid)\n RETURNS boolean\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\n  select exists (\n    select 1 from public.projects p\n    where p.id = project_uuid and public.is_org_member(p.organization_id)\n  );\n$function$\n",
+      "function_name": "can_access_project",
+      "identity_args": "project_uuid uuid",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "definition": "CREATE OR REPLACE FUNCTION public.delete_credential(p_kind text, p_provider text)\n RETURNS boolean\n LANGUAGE sql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\n  delete from public.user_credentials\n  where user_id = auth.uid()\n    and kind = p_kind\n    and provider is not distinct from p_provider\n  returning true;\n$function$\n",
+      "function_name": "delete_credential",
+      "identity_args": "p_kind text, p_provider text",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "definition": "CREATE OR REPLACE FUNCTION public.delete_credential_for(p_user_id uuid, p_kind text, p_provider text)\n RETURNS boolean\n LANGUAGE sql\n SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\n  delete from public.user_credentials\n  where user_id = p_user_id\n    and kind = p_kind\n    and provider is not distinct from p_provider\n  returning true;\n$function$\n",
+      "function_name": "delete_credential_for",
+      "identity_args": "p_user_id uuid, p_kind text, p_provider text",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "definition": "CREATE OR REPLACE FUNCTION public.fx_consume_quota(p_user_id uuid, p_cost bigint, p_window interval DEFAULT '1 day'::interval, p_default_limit bigint DEFAULT 200000)\n RETURNS bigint\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public', 'pg_temp'\nAS $function$\ndeclare\n  v_used bigint;\n  v_reset boolean;\nbegin\n  if p_cost <= 0 then\n    raise exception 'fx_consume_quota: cost must be positive, got %', p_cost\n      using errcode = '22023';\n  end if;\n\n  if p_window is null or p_window <= interval '0 seconds' then\n    raise exception 'fx_consume_quota: window must be positive, got %', p_window\n      using errcode = '22023';\n  end if;\n\n  insert into public.fx_quota as q (user_id, used, quota_limit, window_start, updated_at)\n  values (p_user_id, p_cost, p_default_limit, now(), now())\n  on conflict (user_id) do update\n     set used = case\n                  when q.window_start + p_window <= now() then p_cost\n                  else q.used + p_cost\n                end,\n         window_start = case\n                          when q.window_start + p_window <= now() then now()\n                          else q.window_start\n                        end,\n         updated_at = now()\n   where (case\n             when q.window_start + p_window <= now() then p_cost\n             else q.used + p_cost\n           end) <= q.quota_limit\n  returning q.used into v_used;\n\n  -- No row returned means the WHERE refused the write: quota exhausted, and the\n  -- existing row is untouched. 0 is the denial signal.\n  return coalesce(v_used, 0);\nend;\n$function$\n",
+      "function_name": "fx_consume_quota",
+      "identity_args": "p_user_id uuid, p_cost bigint, p_window interval, p_default_limit bigint",
+      "language": "plpgsql",
+      "security_definer": true
+    },
+    {
+      "definition": "CREATE OR REPLACE FUNCTION public.fx_settle_quota(p_user_id uuid, p_reserved bigint, p_actual bigint, p_window interval DEFAULT '1 day'::interval)\n RETURNS bigint\n LANGUAGE plpgsql\n SECURITY DEFINER\n SET search_path TO 'public', 'pg_temp'\nAS $function$\ndeclare\n  v_used bigint;\nbegin\n  if p_reserved <= 0 then\n    raise exception 'fx_settle_quota: reserved must be positive, got %', p_reserved\n      using errcode = '22023';\n  end if;\n\n  if p_actual < 0 then\n    raise exception 'fx_settle_quota: actual must not be negative, got %', p_actual\n      using errcode = '22023';\n  end if;\n\n  if p_window is null or p_window <= interval '0 seconds' then\n    raise exception 'fx_settle_quota: window must be positive, got %', p_window\n      using errcode = '22023';\n  end if;\n\n  update public.fx_quota as q\n     set used = greatest(0, least(q.quota_limit, q.used - p_reserved + p_actual)),\n         updated_at = now()\n   where q.user_id = p_user_id\n     and q.window_start + p_window > now()\n  returning q.used into v_used;\n\n  return coalesce(v_used, 0);\nend;\n$function$\n",
+      "function_name": "fx_settle_quota",
+      "identity_args": "p_user_id uuid, p_reserved bigint, p_actual bigint, p_window interval",
+      "language": "plpgsql",
+      "security_definer": true
+    },
+    {
+      "definition": "CREATE OR REPLACE FUNCTION public.handle_updated_at()\n RETURNS trigger\n LANGUAGE plpgsql\nAS $function$\nbegin\n  new.updated_at = now();\n  return new;\nend;\n$function$\n",
+      "function_name": "handle_updated_at",
+      "identity_args": "",
+      "language": "plpgsql",
+      "security_definer": false
+    },
+    {
+      "definition": "CREATE OR REPLACE FUNCTION public.is_org_member(org_id uuid)\n RETURNS boolean\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\n  select\n    exists (\n      select 1 from public.organizations o\n      where o.id = org_id and o.owner_id = auth.uid()\n    )\n    or exists (\n      select 1 from public.organization_members m\n      where m.organization_id = org_id and m.user_id = auth.uid()\n    );\n$function$\n",
+      "function_name": "is_org_member",
+      "identity_args": "org_id uuid",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "definition": "CREATE OR REPLACE FUNCTION public.is_org_owner(org_id uuid)\n RETURNS boolean\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\n  select exists (\n    select 1 from public.organizations o\n    where o.id = org_id and o.owner_id = auth.uid()\n  );\n$function$\n",
+      "function_name": "is_org_owner",
+      "identity_args": "org_id uuid",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "definition": "CREATE OR REPLACE FUNCTION public.list_credential_providers()\n RETURNS TABLE(kind text, provider text, configured_at timestamp with time zone)\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\n  select c.kind, c.provider, c.updated_at\n  from public.user_credentials c\n  where c.user_id = auth.uid()\n  order by c.kind, c.provider;\n$function$\n",
+      "function_name": "list_credential_providers",
+      "identity_args": "",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "definition": "CREATE OR REPLACE FUNCTION public.list_credential_providers_for(p_user_id uuid)\n RETURNS TABLE(kind text, provider text, configured_at timestamp with time zone)\n LANGUAGE sql\n STABLE SECURITY DEFINER\n SET search_path TO 'public'\nAS $function$\n  select c.kind, c.provider, c.updated_at\n  from public.user_credentials c\n  where c.user_id = p_user_id\n  order by c.kind, c.provider;\n$function$\n",
+      "function_name": "list_credential_providers_for",
+      "identity_args": "p_user_id uuid",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "definition": "CREATE OR REPLACE FUNCTION public.pgmq_delete(queue_name text, msg_id bigint)\n RETURNS boolean\n LANGUAGE sql\n SECURITY DEFINER\nAS $function$\n    select pgmq.delete(queue_name, msg_id);\n  $function$\n",
+      "function_name": "pgmq_delete",
+      "identity_args": "queue_name text, msg_id bigint",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "definition": "CREATE OR REPLACE FUNCTION public.pgmq_metrics(queue_name text)\n RETURNS jsonb\n LANGUAGE sql\n SECURITY DEFINER\nAS $function$\n    select row_to_json(pgmq.metrics(queue_name))::jsonb;\n  $function$\n",
+      "function_name": "pgmq_metrics",
+      "identity_args": "queue_name text",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "definition": "CREATE OR REPLACE FUNCTION public.pgmq_read(queue_name text, vt integer DEFAULT 30, qty integer DEFAULT 1)\n RETURNS TABLE(msg_id bigint, read_ct integer, enqueued_at timestamp with time zone, vt timestamp with time zone, message jsonb)\n LANGUAGE sql\n SECURITY DEFINER\nAS $function$\n    select msg_id, read_ct, enqueued_at, vt, message::jsonb\n    from pgmq.read(queue_name, vt, qty);\n  $function$\n",
+      "function_name": "pgmq_read",
+      "identity_args": "queue_name text, vt integer, qty integer",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "definition": "CREATE OR REPLACE FUNCTION public.pgmq_send(queue_name text, msg jsonb)\n RETURNS bigint\n LANGUAGE sql\n SECURITY DEFINER\nAS $function$\n    select pgmq.send(queue_name, msg);\n  $function$\n",
+      "function_name": "pgmq_send",
+      "identity_args": "queue_name text, msg jsonb",
+      "language": "sql",
+      "security_definer": true
+    },
+    {
+      "definition": "CREATE OR REPLACE FUNCTION public.pgmq_set_vt(queue_name text, msg_id bigint, vt integer)\n RETURNS void\n LANGUAGE plpgsql\n SECURITY DEFINER\nAS $function$\n  begin\n    perform pgmq.set_vt(queue_name, msg_id, vt);\n  end;\n  $function$\n",
+      "function_name": "pgmq_set_vt",
+      "identity_args": "queue_name text, msg_id bigint, vt integer",
+      "language": "plpgsql",
+      "security_definer": true
+    }
+  ],
+  "grants": [],
+  "indexes": [
+    {
+      "definition": "CREATE UNIQUE INDEX agent_skills_pkey ON public.agent_skills USING btree (id)",
+      "index_name": "agent_skills_pkey",
+      "table_name": "agent_skills"
+    },
+    {
+      "definition": "CREATE INDEX agent_skills_project_id_idx ON public.agent_skills USING btree (project_id)",
+      "index_name": "agent_skills_project_id_idx",
+      "table_name": "agent_skills"
+    },
+    {
+      "definition": "CREATE UNIQUE INDEX agent_skills_project_id_name_key ON public.agent_skills USING btree (project_id, name)",
+      "index_name": "agent_skills_project_id_name_key",
+      "table_name": "agent_skills"
+    },
+    {
+      "definition": "CREATE UNIQUE INDEX chat_messages_pkey ON public.chat_messages USING btree (id)",
+      "index_name": "chat_messages_pkey",
+      "table_name": "chat_messages"
+    },
+    {
+      "definition": "CREATE INDEX chat_messages_session_id_idx ON public.chat_messages USING btree (session_id)",
+      "index_name": "chat_messages_session_id_idx",
+      "table_name": "chat_messages"
+    },
+    {
+      "definition": "CREATE UNIQUE INDEX chat_sessions_pkey ON public.chat_sessions USING btree (id)",
+      "index_name": "chat_sessions_pkey",
+      "table_name": "chat_sessions"
+    },
+    {
+      "definition": "CREATE INDEX chat_sessions_project_id_idx ON public.chat_sessions USING btree (project_id)",
+      "index_name": "chat_sessions_project_id_idx",
+      "table_name": "chat_sessions"
+    },
+    {
+      "definition": "CREATE UNIQUE INDEX github_syncs_pkey ON public.github_syncs USING btree (id)",
+      "index_name": "github_syncs_pkey",
+      "table_name": "github_syncs"
+    },
+    {
+      "definition": "CREATE INDEX github_syncs_project_id_idx ON public.github_syncs USING btree (project_id)",
+      "index_name": "github_syncs_project_id_idx",
+      "table_name": "github_syncs"
+    },
+    {
+      "definition": "CREATE UNIQUE INDEX organization_members_pkey ON public.organization_members USING btree (organization_id, user_id)",
+      "index_name": "organization_members_pkey",
+      "table_name": "organization_members"
+    },
+    {
+      "definition": "CREATE INDEX organization_members_user_id_idx ON public.organization_members USING btree (user_id)",
+      "index_name": "organization_members_user_id_idx",
+      "table_name": "organization_members"
+    },
+    {
+      "definition": "CREATE UNIQUE INDEX organizations_owner_slug_key ON public.organizations USING btree (owner_id, slug)",
+      "index_name": "organizations_owner_slug_key",
+      "table_name": "organizations"
+    },
+    {
+      "definition": "CREATE UNIQUE INDEX organizations_pkey ON public.organizations USING btree (id)",
+      "index_name": "organizations_pkey",
+      "table_name": "organizations"
+    },
+    {
+      "definition": "CREATE UNIQUE INDEX profiles_pkey ON public.profiles USING btree (id)",
+      "index_name": "profiles_pkey",
+      "table_name": "profiles"
+    },
+    {
+      "definition": "CREATE UNIQUE INDEX project_audits_pkey ON public.project_audits USING btree (id)",
+      "index_name": "project_audits_pkey",
+      "table_name": "project_audits"
+    },
+    {
+      "definition": "CREATE INDEX project_audits_project_id_idx ON public.project_audits USING btree (project_id)",
+      "index_name": "project_audits_project_id_idx",
+      "table_name": "project_audits"
+    },
+    {
+      "definition": "CREATE UNIQUE INDEX project_files_pkey ON public.project_files USING btree (id)",
+      "index_name": "project_files_pkey",
+      "table_name": "project_files"
+    },
+    {
+      "definition": "CREATE INDEX project_files_project_id_idx ON public.project_files USING btree (project_id)",
+      "index_name": "project_files_project_id_idx",
+      "table_name": "project_files"
+    },
+    {
+      "definition": "CREATE UNIQUE INDEX project_files_project_id_path_key ON public.project_files USING btree (project_id, path)",
+      "index_name": "project_files_project_id_path_key",
+      "table_name": "project_files"
+    },
+    {
+      "definition": "CREATE INDEX projects_organization_id_idx ON public.projects USING btree (organization_id)",
+      "index_name": "projects_organization_id_idx",
+      "table_name": "projects"
+    },
+    {
+      "definition": "CREATE UNIQUE INDEX projects_pkey ON public.projects USING btree (id)",
+      "index_name": "projects_pkey",
+      "table_name": "projects"
+    },
+    {
+      "definition": "CREATE UNIQUE INDEX user_credentials_pkey ON public.user_credentials USING btree (id)",
+      "index_name": "user_credentials_pkey",
+      "table_name": "user_credentials"
+    },
+    {
+      "definition": "CREATE INDEX user_credentials_user_id_idx ON public.user_credentials USING btree (user_id)",
+      "index_name": "user_credentials_user_id_idx",
+      "table_name": "user_credentials"
+    },
+    {
+      "definition": "CREATE UNIQUE INDEX user_credentials_user_id_kind_provider_key ON public.user_credentials USING btree (user_id, kind, provider)",
+      "index_name": "user_credentials_user_id_kind_provider_key",
+      "table_name": "user_credentials"
+    }
+  ],
+  "policies": [
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can create skills",
+      "qual": null,
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "agent_skills",
+      "with_check": "can_access_project(project_id)"
+    },
+    {
+      "cmd": "DELETE",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can delete skills",
+      "qual": "can_access_project(project_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "agent_skills",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can update skills",
+      "qual": "can_access_project(project_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "agent_skills",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can view skills",
+      "qual": "can_access_project(project_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "agent_skills",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can create chat messages",
+      "qual": null,
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "chat_messages",
+      "with_check": "can_access_chat_session(session_id)"
+    },
+    {
+      "cmd": "DELETE",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can delete chat messages",
+      "qual": "can_access_chat_session(session_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "chat_messages",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can view chat messages",
+      "qual": "can_access_chat_session(session_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "chat_messages",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can create chat sessions",
+      "qual": null,
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "chat_sessions",
+      "with_check": "can_access_project(project_id)"
+    },
+    {
+      "cmd": "DELETE",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can delete chat sessions",
+      "qual": "can_access_project(project_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "chat_sessions",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can update chat sessions",
+      "qual": "can_access_project(project_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "chat_sessions",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can view chat sessions",
+      "qual": "can_access_project(project_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "chat_sessions",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can create github syncs",
+      "qual": null,
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "github_syncs",
+      "with_check": "can_access_project(project_id)"
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can update github syncs",
+      "qual": "can_access_project(project_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "github_syncs",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can view github syncs",
+      "qual": "can_access_project(project_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "github_syncs",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can view membership",
+      "qual": "((user_id = auth.uid()) OR is_org_owner(organization_id))",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "organization_members",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Owners can add members",
+      "qual": null,
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "organization_members",
+      "with_check": "is_org_owner(organization_id)"
+    },
+    {
+      "cmd": "DELETE",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Owners can remove members",
+      "qual": "is_org_owner(organization_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "organization_members",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can view their organizations",
+      "qual": "((owner_id = auth.uid()) OR is_org_member(id))",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "organizations",
+      "with_check": null
+    },
+    {
+      "cmd": "DELETE",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Owners can delete their organizations",
+      "qual": "(owner_id = auth.uid())",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "organizations",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Owners can update their organizations",
+      "qual": "(owner_id = auth.uid())",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "organizations",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Users can create organizations",
+      "qual": null,
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "organizations",
+      "with_check": "(owner_id = auth.uid())"
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Users can insert own profile",
+      "qual": null,
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "profiles",
+      "with_check": "(auth.uid() = id)"
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Users can update own profile",
+      "qual": "(auth.uid() = id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "profiles",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Users can view own profile",
+      "qual": "(auth.uid() = id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "profiles",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can create audits",
+      "qual": null,
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "project_audits",
+      "with_check": "can_access_project(project_id)"
+    },
+    {
+      "cmd": "DELETE",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can delete audits",
+      "qual": "can_access_project(project_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "project_audits",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can view audits",
+      "qual": "can_access_project(project_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "project_audits",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can create project files",
+      "qual": null,
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "project_files",
+      "with_check": "can_access_project(project_id)"
+    },
+    {
+      "cmd": "DELETE",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can delete project files",
+      "qual": "can_access_project(project_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "project_files",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can update project files",
+      "qual": "can_access_project(project_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "project_files",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can view project files",
+      "qual": "can_access_project(project_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "project_files",
+      "with_check": null
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can create projects",
+      "qual": null,
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "projects",
+      "with_check": "is_org_member(organization_id)"
+    },
+    {
+      "cmd": "DELETE",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can delete projects",
+      "qual": "is_org_member(organization_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "projects",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can update projects",
+      "qual": "is_org_member(organization_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "projects",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Members can view projects",
+      "qual": "is_org_member(organization_id)",
+      "roles": "{public}",
+      "schema_name": "public",
+      "table_name": "projects",
+      "with_check": null
+    },
+    {
+      "cmd": "DELETE",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Users delete own site checkpoints",
+      "qual": "((bucket_id = 'site-checkpoints'::text) AND ((storage.foldername(name))[1] = (auth.uid())::text))",
+      "roles": "{public}",
+      "schema_name": "storage",
+      "table_name": "objects",
+      "with_check": null
+    },
+    {
+      "cmd": "SELECT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Users read own site checkpoints",
+      "qual": "((bucket_id = 'site-checkpoints'::text) AND ((storage.foldername(name))[1] = (auth.uid())::text))",
+      "roles": "{public}",
+      "schema_name": "storage",
+      "table_name": "objects",
+      "with_check": null
+    },
+    {
+      "cmd": "UPDATE",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Users update own site checkpoints",
+      "qual": "((bucket_id = 'site-checkpoints'::text) AND ((storage.foldername(name))[1] = (auth.uid())::text))",
+      "roles": "{public}",
+      "schema_name": "storage",
+      "table_name": "objects",
+      "with_check": "((bucket_id = 'site-checkpoints'::text) AND ((storage.foldername(name))[1] = (auth.uid())::text) AND (owner = auth.uid()))"
+    },
+    {
+      "cmd": "INSERT",
+      "permissive": "PERMISSIVE",
+      "policy_name": "Users upload own site checkpoints",
+      "qual": null,
+      "roles": "{public}",
+      "schema_name": "storage",
+      "table_name": "objects",
+      "with_check": "((bucket_id = 'site-checkpoints'::text) AND ((storage.foldername(name))[1] = (auth.uid())::text) AND (owner = auth.uid()))"
+    }
+  ],
+  "tables": [
+    {
+      "rls_enabled": true,
+      "rls_forced": false,
+      "table_name": "agent_skills"
+    },
+    {
+      "rls_enabled": true,
+      "rls_forced": false,
+      "table_name": "chat_messages"
+    },
+    {
+      "rls_enabled": true,
+      "rls_forced": false,
+      "table_name": "chat_sessions"
+    },
+    {
+      "rls_enabled": true,
+      "rls_forced": false,
+      "table_name": "github_syncs"
+    },
+    {
+      "rls_enabled": true,
+      "rls_forced": false,
+      "table_name": "organization_members"
+    },
+    {
+      "rls_enabled": true,
+      "rls_forced": false,
+      "table_name": "organizations"
+    },
+    {
+      "rls_enabled": true,
+      "rls_forced": false,
+      "table_name": "profiles"
+    },
+    {
+      "rls_enabled": true,
+      "rls_forced": false,
+      "table_name": "project_audits"
+    },
+    {
+      "rls_enabled": true,
+      "rls_forced": false,
+      "table_name": "project_files"
+    },
+    {
+      "rls_enabled": true,
+      "rls_forced": false,
+      "table_name": "projects"
+    },
+    {
+      "rls_enabled": true,
+      "rls_forced": false,
+      "table_name": "user_credentials"
+    }
+  ],
+  "triggers": []
+}
